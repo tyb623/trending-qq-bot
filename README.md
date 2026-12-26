@@ -51,7 +51,7 @@ TRENDING_URL = "https://github.com/trending?since=daily"
 > 
 > 【1】xxx/xxx
 > 🔗 仓库地址：https://github.com/xxx/xxx
-> 📝 项目简介：中文翻译后的项目介绍
+> 📝 项目简介：xxx
 > 💻 主要语言：Python
 > ⭐ 总Star数：12.5k
 > ✨ 今日新增：300 stars today
@@ -62,7 +62,7 @@ TRENDING_URL = "https://github.com/trending?since=daily"
 
 ## ❓ 常见问题
 1. **为什么没有收到QQ推送？**
-   - 检查Qmsg后台是否已经添加了你的QQ号到接收列表
+   - 检查Qmsg后台是否已经添加了你的QQ号本到接收列表
    - 检查两个Secrets是否配置正确：QMSG_KEY和QQ_NUMBER有没有填错
    - 去Actions页面查看运行日志，看是否有报错信息
    - 确保你添加的QQ号已经和Qmsg机器人成为好友（按照Qmsg官网提示添加好友）
@@ -72,3 +72,11 @@ TRENDING_URL = "https://github.com/trending?since=daily"
 
 3. **翻译失败怎么办？**
    脚本内置了降级逻辑，翻译失败时会自动使用英文原文，不会影响推送。
+
+
+## 写在最后
+1.本插件（姑且算作插件）由AI制作，本人没有参与任何代码检查、修改，仅作为一种娱乐或者说是体验github。
+
+2.本插件现存问题有如：无法直接推送至QQ，欢迎大家提供Issues。
+
+3.作者还是高中生，制作此项目初衷是希望借鉴到dithub的优秀作品，而非盈利、引流，也没有时间手搓代码，但仍旧感谢大家的喜欢、按需使用。
