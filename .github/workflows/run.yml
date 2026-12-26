@@ -1,0 +1,27 @@
+name: GitHub Trending 每日QQ推送
+
+on:
+  schedule:
+    - cron: '0 1 * * *'    # UTC 1:00 = 北京时间每天 9:00
+  workflow_dispatch:        # 允许手动点击运行
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 运行推送脚本
+        env:
+          QMSG_KEY: ${{ secrets.QMSG_KEY }}
+          QQ_NUMBER: ${{ secrets.QQ_NUMBER }}
+        run: python main.py
